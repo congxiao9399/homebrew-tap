@@ -21,6 +21,16 @@ brew install --cask lucidshot
 brew upgrade --cask lucidshot
 ```
 
+## CLI Usage
+
+Installing via Homebrew automatically links the global `lucidshot` CLI into your `PATH`:
+
+```bash
+lucidshot --version
+lucidshot ocr screenshot.png
+lucidshot redact input.png redacted.png --style mosaic --custom "ProjectX,/secret-[0-9]+/"
+```
+
 ## Uninstall
 
 ```bash

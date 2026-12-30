@@ -1,6 +1,6 @@
 cask "lucidshot" do
-  version "1.2.0"
-  sha256 "62db498845eb61a836c5a519b77a682845f32dfa6ef3abe4b1ca6b190e7f94d1"
+  version "1.3.0"
+  sha256 "944ea6f943595a9e69b1118eca88b7a19fcb9792870c9dc140b66478c216bffd"
 
   url "https://github.com/congxiao9399/LucidShot/releases/download/v#{version}/LucidShot-#{version}.dmg"
   name "LucidShot"
@@ -10,6 +10,7 @@ cask "lucidshot" do
   depends_on macos: ">= :sonoma"
 
   app "LucidShot.app"
+  binary "#{appdir}/LucidShot.app/Contents/MacOS/LucidShot", target: "lucidshot"
 
   postflight do
     system_command "/usr/bin/xattr",
