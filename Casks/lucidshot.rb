@@ -1,6 +1,6 @@
 cask "lucidshot" do
-  version "1.3.0"
-  sha256 "944ea6f943595a9e69b1118eca88b7a19fcb9792870c9dc140b66478c216bffd"
+  version "1.3.1"
+  sha256 "aec25d98c10c95a3e97d1540cb256e5eb180c5d5134ad5033d29389aa6285f42"
 
   url "https://github.com/congxiao9399/LucidShot/releases/download/v#{version}/LucidShot-#{version}.dmg"
   name "LucidShot"
